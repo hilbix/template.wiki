@@ -183,6 +183,19 @@ Loops:
   - As things like `{{{{cmd}}}}` is possible, loops must re-interpret everything.
   - So we need a way to store the position within the template into the scope and reset to it.
   - Keep in mind that templates can be read from stdin and may be non-seekable.
+- `for` loops etc. should mostly be implicite for template generation
+  - Read: I do not like to write `for` just to create 1000 sample files
+  - What I rather do is to define (implicitely) 1000 variants of the input variable which then creates 1 file, each
+  - See also "IO":  If a file already exists (happens to be created multiple times) it is compared!
+- This way you can have redundant definitions, like 2 different templates happen to create the same file with different input.
+  - **I already needed that in a project** where files could stem from different sources, but the result must be the same.
+- Also this allows to have some databases which share a lot of common things but got different updates with new data.
+  - The common things must be kept equal.  So if something breaks apart, I want to get notified.
+- Same true for things like refactoring
+  - Perhaps you have an old code base with some complex templating
+  - And you refactor it into more simple templating
+  - However you want to keep things stable, so both ways must create the same output
+  - It's a PITA if you are not able to run the templates against the same output and these different runs might harm each other
 
 Data structures:
 
