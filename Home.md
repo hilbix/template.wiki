@@ -236,4 +236,4 @@ https://github.com/zeromq/gsl
 - It is good that it is able to process and understand XML natively
 - But it always needs XML
 - Today, things should either use JSON
-- Or - as I like it much more - plain old text files with TABbed line structures.
+- Or - as I like it much more - plain old text files with TABbed line structures, as of 1977.
