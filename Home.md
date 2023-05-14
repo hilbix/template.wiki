@@ -212,3 +212,12 @@ There ain't no configuration.  No implicit `/etc/` config.  None in `$HOME`.  No
   - This allows to read in some file, of course.
   - But I hate "do not read .netrc" option or similar, because this is too error prone
 - If you need config, wrap the command.
+
+# What I do not like
+
+https://github.com/zeromq/gsl
+
+- It is good that it is able to process and understand XML natively
+- But it always needs XML
+- Today, things should either use JSON
+- Or - as I like it much more - plain old text files with TABbed line structures.
