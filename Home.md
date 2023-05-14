@@ -196,6 +196,9 @@ Loops:
   - And you refactor it into more simple templating
   - However you want to keep things stable, so both ways must create the same output
   - It's a PITA if you are not able to run the templates against the same output and these different runs might harm each other
+  - You can create variant A into dir A and variant B into dir B and then do a `diff -r A B`.
+  - But much better to create variant A into dir X and then variant B into dir X as well and it breaks, as soon as things went south in B.
+
 
 Data structures:
 
